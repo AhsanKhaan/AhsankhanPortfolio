@@ -21,7 +21,7 @@ Instructions for any AI agent working in this repo (Claude Code, Codex, Cursorâ€
 - The CV (`private/cv/`) is attached only by local scripts, never by a public route.
 - Job agent: nothing is sent without Ahsan's approval in a review session; never automate LinkedIn or submit ATS forms; contact only addresses published on a company's own site.
 - No hex colors in components (use brand tokens). Respect `prefers-reduced-motion`.
-- Never link the private AK Site Kit repository. No Docker claims, no academic or practice projects on the site or CV.
+- Never link the private AK Site Kit repository. No Docker claims, no academic or practice projects on the site or CV, except the Voice Content Searcher final-year project, which Ahsan asked to feature.
 
 ## Agent team (imported from AK Site Kit)
 Agents propose, scripts decide, Ahsan approves. Content comes from experience (`brand/profile.json`, `data/*.ts`, the

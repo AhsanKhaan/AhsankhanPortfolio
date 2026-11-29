@@ -163,7 +163,7 @@ export const featuredRepos: FeaturedRepo[] = [
   },
 ];
 
-// Earlier client work that lives in private or legacy repositories. No links on purpose.
+// Earlier work (client projects and the final-year project) in private or legacy repositories. No links on purpose.
 export const earlierWork = [
   {
     name: "Multi-vendor pet marketplace",
@@ -185,6 +185,17 @@ export const earlierWork = [
     detail: "Restaurant ordering and operations dashboard with order tracking and analytics.",
     stack: "Laravel 8, PHP, MySQL",
     commits: "85+ commits",
+  },
+  {
+    // Final-year project (BS Computer Science, UBIT, University of Karachi): the one academic
+    // project on the site, kept on Ahsan's request (AGENTS.md). Commits: the three public
+    // VoiceContentSearcher repositories.
+    name: "Voice Content Searcher",
+    year: "2019 to 2020",
+    detail:
+      "Final-year project: find what was said inside audio by typing text, a problem most audio apps leave unsolved. I built the Android app that records, plays back and stores voice notes on Firebase as the base for that search.",
+    stack: "Java, Android, Firebase",
+    commits: "10 commits",
   },
 ];
 
