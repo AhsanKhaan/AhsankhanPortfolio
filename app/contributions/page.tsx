@@ -97,7 +97,7 @@ export default function ContributionsPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-brand-muted">
               The repositories that best show how I work today: agent pipelines with real guardrails, backend architecture built
-              for scale on a small budget, and products shipped with tests and CI. Coursework and practice projects are left out.
+              for scale on a small budget, and products shipped with tests and CI. Coursework and practice projects are left out, apart from my final-year project.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a
@@ -265,11 +265,11 @@ export default function ContributionsPage() {
           <div className="mx-auto max-w-6xl">
             <FadeIn>
               <h2 className={sectionHeading} style={{ fontSize: "clamp(1.8rem, 4.5vw, 3rem)" }}>
-                Earlier client work
+                Earlier work
               </h2>
-              <p className="mb-8 mt-3 max-w-2xl text-brand-muted">Where the first thousand commits went.</p>
+              <p className="mb-8 mt-3 max-w-2xl text-brand-muted">Where my early commits went.</p>
             </FadeIn>
-            <ul className="grid gap-4 md:grid-cols-3">
+            <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
               {earlierWork.map((w) => (
                 <li key={w.name} className="glow-card flex flex-col gap-2 p-6">
                   <p className="font-mono text-xs text-brand-accent-start">
