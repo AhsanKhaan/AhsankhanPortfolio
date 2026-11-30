@@ -48,7 +48,7 @@
     "@tsparticles/react": "^3.0.0",
     "@tsparticles/slim": "^4.5.3",
     "clsx": "^2.1.1",
-    "framer-motion": "^11.17.0",
+    "framer-motion": "^14.14.0",
     "lottie-react": "^2.4.1",
     "mailchecker": "^6.0.21",
     "mini-svg-data-uri": "^1.4.4",
