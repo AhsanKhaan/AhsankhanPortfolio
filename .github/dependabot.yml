@@ -14,6 +14,11 @@ updates:
       npm-minor-patch:
         patterns: ["*"]
         update-types: ["minor", "patch"]
+    ignore:
+      # Tailwind 4 is a rewrite with a new config format: it needs a planned migration, not a
+      # Dependabot bump, so major Tailwind versions are skipped here.
+      - dependency-name: "tailwindcss"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
