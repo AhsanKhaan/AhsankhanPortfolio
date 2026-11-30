@@ -37,7 +37,9 @@ jobs:
       - name: Fetch stats from GitHub
         env:
           GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
-        run: node scripts/fetch-github-stats.mjs
+        # The script imports lib/githubStats.ts; the flag hides Node's notice that package.json
+        # does not declare a module type (harmless: Node detects ES modules correctly).
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/fetch-github-stats.mjs
       - name: Check the new file
         run: npx vitest run tests/unit/githubStats.test.ts
       - name: Commit if changed
