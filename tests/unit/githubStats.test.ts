@@ -99,7 +99,7 @@ describe("data files", () => {
 describe("scripts/fetch-github-stats.mjs", () => {
   it("writes a valid stats file from recorded history", () => {
     const out = join(mkdtempSync(join(tmpdir(), "ghstats-")), "stats.json");
-    execFileSync(process.execPath, ["scripts/fetch-github-stats.mjs", "--fixture", "tests/fixtures/github-history.json", "--out", out], { stdio: "pipe" });
+    execFileSync(process.execPath, ["--disable-warning=MODULE_TYPELESS_PACKAGE_JSON", "scripts/fetch-github-stats.mjs", "--fixture", "tests/fixtures/github-history.json", "--out", out], { stdio: "pipe" });
     const written = JSON.parse(readFileSync(out, "utf8"));
     expect(isGithubStats(written)).toBe(true);
     expect(written).toMatchObject({ commits: 3, pullRequests: 1 });

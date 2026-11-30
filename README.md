@@ -77,7 +77,7 @@ One-time setup:
 2. Add it to this repository as an Actions secret named **`GH_STATS_TOKEN`** (Settings → Secrets and variables → Actions). Never commit it.
 3. Run the workflow from the Actions tab (**github-stats → Run workflow**) any time you want an update before the 1st.
 
-To refresh by hand: `GH_STATS_TOKEN=… node scripts/fetch-github-stats.mjs`. Without the token it reads only the public repos and keeps the current pull-request count. Offline check against recorded history: `node scripts/fetch-github-stats.mjs --fixture tests/fixtures/github-history.json --out /tmp/stats.json`.
+To refresh by hand: `GH_STATS_TOKEN=… node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/fetch-github-stats.mjs`. Without the token it reads only the public repos and keeps the current pull-request count. Offline check against recorded history: `node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/fetch-github-stats.mjs --fixture tests/fixtures/github-history.json --out /tmp/stats.json`.
 
 To get your past work credited on your GitHub profile graph too, add `ahsankhan.ubit@gmail.com` under GitHub → Settings → Emails, and set `git config --global user.email "ahsankhan.ubit@gmail.com"` on your computer so future commits carry a valid address.
 

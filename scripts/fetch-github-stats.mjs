@@ -2,8 +2,11 @@
 // /contributions) from the major projects listed in data/majorProjects.json. Run monthly by
 // .github/workflows/github-stats.yml; run it yourself any time:
 //
-//   GH_STATS_TOKEN=<token> node scripts/fetch-github-stats.mjs
-//   node scripts/fetch-github-stats.mjs --fixture tests/fixtures/github-history.json --out /tmp/stats.json
+//   GH_STATS_TOKEN=<token> node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/fetch-github-stats.mjs
+//   node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/fetch-github-stats.mjs --fixture tests/fixtures/github-history.json --out /tmp/stats.json
+//
+// The flag only hides Node's notice that package.json declares no module type when this
+// script imports lib/githubStats.ts; Node detects the ES module syntax correctly either way.
 //
 // Commits are read from each repository's own git history (every branch, no merges), so
 // they count whichever of Ahsan's addresses they carry, including the old one GitHub cannot
