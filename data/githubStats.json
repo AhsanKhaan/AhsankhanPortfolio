@@ -1,10 +1,10 @@
 {
   "source": "git-history",
-  "generatedAt": "2026-12-01T21:13:38.457Z",
+  "generatedAt": "2026-12-01T22:07:05.343Z",
   "since": "2020-01-01",
   "repos": 18,
   "commits": 837,
-  "pullRequests": 44,
+  "pullRequests": 37,
   "quarters": [
     {
       "quarter": "2020-Q1",
