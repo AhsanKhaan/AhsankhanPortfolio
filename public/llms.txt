@@ -27,7 +27,7 @@ React, Next.js, TypeScript, JavaScript, Node.js, Laravel, REST APIs, MongoDB, My
 - AK Site Kit: a 21-agent Claude Code pipeline that takes a content site from keyword research to a gated Cloudflare launch, with automated code review, CodeQL, gitleaks, Lighthouse CI and OWASP ZAP in GitHub Actions
 - Calculator Porch (https://calculatorporch.com): a programmatic SEO calculator site on a config-driven engine, Next.js 16 static export on Cloudflare Pages
 - CIP-2026 (https://github.com/AhsanKhaan/cip-2026): commodity and currency rates platform with BullMQ workers on a Hetzner VPS, Redis caching and MongoDB time-series data
-- AK Client Kit: an Astro-based client website pipeline with vendor-neutral agents (in progress)
+- Social Media Downloader (https://www.socialmediadownloader.app): a free downloader for public posts on 13+ platforms (video, MP3, photos), built solo with Next.js 16 on Cloudflare Workers; installable PWA in 5 languages, 2,200+ tests and security scans in CI
 
 ## Pages
 

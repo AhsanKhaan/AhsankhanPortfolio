@@ -3,6 +3,7 @@ import Link from "next/link";
 import { IconArrowRight, IconArrowUpRight, IconBrandGithub, IconLock, IconTrophy } from "@tabler/icons-react";
 import SiteNav from "../components/sections/SiteNav";
 import FadeIn from "../components/ui/FadeIn";
+import MockupCarousel from "../components/ui/MockupCarousel";
 import AgenticAI from "../components/sections/AgenticAI";
 import Footer from "../components/sections/Footer";
 import { profile } from "@/data/profile";
@@ -68,6 +69,7 @@ const jsonLd = {
 };
 
 const statusStyle: Record<RepoStatus, string> = {
+  Shipped: "border-brand-accent-end text-brand-accent-end",
   "Pre-launch": "border-brand-accent-end text-brand-accent-end",
   "Public repo": "border-brand-accent-start text-brand-accent-start",
   "Private repo": "border-brand-border text-brand-muted",
@@ -250,6 +252,7 @@ export default function ContributionsPage() {
                           )}
                         </div>
                       </div>
+                      {r.mockups && r.mockups.length > 0 && <MockupCarousel name={r.name} mockups={r.mockups} />}
                     </article>
                   </FadeIn>
                 </li>
