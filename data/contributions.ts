@@ -33,7 +33,7 @@ export const githubAchievements = [
   { name: "Arctic Code Vault Contributor", detail: "Code preserved in the 2020 GitHub Archive Program" },
 ];
 
-export type RepoStatus = "Pre-launch" | "Public repo" | "Private repo" | "In progress";
+export type RepoStatus = "Shipped" | "Pre-launch" | "Public repo" | "Private repo" | "In progress";
 
 export interface FeaturedRepo {
   name: string;
@@ -45,6 +45,8 @@ export interface FeaturedRepo {
   metrics: { value: string; label: string }[];
   // Only set for work that can be opened by a visitor. Private repositories carry no link.
   link?: { href: string; label: string };
+  // Screenshots or mockups of the product (public/assets/projects/...), first one leads.
+  mockups?: { src: string; alt: string }[];
 }
 
 export const featuredRepos: FeaturedRepo[] = [
@@ -111,21 +113,43 @@ export const featuredRepos: FeaturedRepo[] = [
     link: { href: "https://github.com/AhsanKhaan/cip-2026", label: "github.com/AhsanKhaan/cip-2026" },
   },
   {
-    name: "AK Client Kit",
-    kicker: "Client website pipeline",
-    status: "In progress",
+    name: "Social Media Downloader",
+    kicker: "Media downloader web app",
+    status: "Shipped",
     summary:
-      "The agency version of the site factory: takes a client's requirements and produces a custom, animated Astro website with an optional private CMS. The first phase, the skeleton and provider layer, is built.",
+      "A free, no-sign-up downloader for public posts on TikTok, X, Instagram, Facebook, Reddit, Pinterest, Threads and more: paste a link, preview it, and save the video, the sound or every photo. I built it solo, from design and frontend to the edge backend, DevOps and SEO.",
     highlights: [
-      "Astro as the site framework, so static sections ship no JavaScript and motion stays inside a performance budget",
-      "Rules, agents and skills written once in a vendor-neutral format, then generated for Claude Code, OpenAI Codex, Gemini CLI and Qwen Code",
-      "Append-only, hash-chained ledger of gate runs and approvals",
-      "Git hooks and CI that block secrets, forced pushes and direct commits to main",
+      "Next.js 16 static export on Cloudflare Workers Static Assets, with a Worker answering the API, so it runs on Cloudflare's free tier with no server to maintain",
+      "Video in original quality, MP3 with title, artist and cover art written into the file, photo carousels as single images or one ZIP, slideshows rendered to MP4, several links at once and subtitles",
+      "Installable PWA: Android's share sheet sends a link straight to the app, in 5 languages including right-to-left Arabic",
+      "Private by design: public posts only, files streamed rather than stored, and a found result held in memory for 3 minutes at most",
+      "8 GitHub Actions workflows: 2,200+ Vitest tests, Lighthouse CI, CodeQL, Semgrep, Gitleaks and OpenSSF Scorecard on every pull request",
+      "About 206 users in the first week with no paid marketing, around 10% of traffic referred by ChatGPT",
     ],
-    stack: ["Astro", "Node.js", "Claude Code", "OpenAI Codex", "Gemini CLI", "Git hooks"],
+    stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Cloudflare Workers", "PWA", "Vitest", "GitHub Actions"],
     metrics: [
-      { value: "4", label: "agent runtimes" },
-      { value: "1/10", label: "phases built" },
+      { value: "13+", label: "platforms" },
+      { value: "5", label: "languages" },
+      { value: "2.2k+", label: "tests" },
+    ],
+    link: { href: "https://www.socialmediadownloader.app", label: "socialmediadownloader.app" },
+    mockups: [
+      {
+        src: "/assets/projects/social-media-downloader/paste-a-link.webp",
+        alt: "Social Media Downloader home page: paste a link to a public post and save it as video, MP3 or photos, free with no sign-up",
+      },
+      {
+        src: "/assets/projects/social-media-downloader/preview-then-choose.webp",
+        alt: "TikTok downloader on a phone: the post is previewed first, then saved as MP4 video or MP3 audio",
+      },
+      {
+        src: "/assets/projects/social-media-downloader/install-as-app.webp",
+        alt: "Installing Social Media Downloader as an app from the browser: no app store, no account",
+      },
+      {
+        src: "/assets/projects/social-media-downloader/private-by-design.webp",
+        alt: "Private by design: public posts only, nothing stored, links held for 3 minutes at most",
+      },
     ],
   },
   {
